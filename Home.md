@@ -40,7 +40,7 @@ Get all users that exist
 | :---------: | :------: | ----------- |
 | -           | -        | -           |
 
-### GET /api/v1/user/[:email]()
+### GET /api/v1/user/[:email](https://github.com/AGenson/moleculer-project-web-store/wiki#get-apiv1useremail)
 
 Get a specific user from his email address
 
@@ -48,7 +48,7 @@ Get a specific user from his email address
 | :---------: | :------: | ----------------------------- |
 | `email`     | `String` | The email address of the user |
 
-### GET /api/v1/user/:email/verify
+### GET /api/v1/user/[:email](https://github.com/AGenson/moleculer-project-web-store/wiki#get-apiv1useremailverify)/verify
 
 Verify if a user exists from his email address
 
@@ -56,7 +56,7 @@ Verify if a user exists from his email address
 | :---------: | :------: | ----------------------------- |
 | `email`     | `String` | The email address of the user |
 
-### PATCH /api/v1/user/:email
+### PATCH /api/v1/user/[:email](https://github.com/AGenson/moleculer-project-web-store/wiki#get-apiv1useremailverify)
 
 Update a user information from his email address
 
