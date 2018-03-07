@@ -20,6 +20,26 @@ The following HTTP requests are based on the **localhost** IP Adresse, like it w
 
 ***http://localhost:3000***
 
+## Application
+
+### GET /status/server
+
+Return the configuration of the server
+
+### GET /status/health
+
+Return the node health
+
+### GET /status/database
+
+Return the whole database instance
+
+### GET /status/reset
+
+Reset the application (empty the database)
+
+---
+
 ## Users
 
 ### POST /api/v1/user
