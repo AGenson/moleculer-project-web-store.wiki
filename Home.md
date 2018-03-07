@@ -60,10 +60,11 @@ Verify if a user exists from his email address
 
 Update a user information from his email address
 
-| Parameter   | Type     | Description               |
-| :---------: | :------: | ------------------------- |
-| `firstname` | `String` | The firstname of the user |
-| `lastname`  | `String` | The lastname of the user  |
+| Parameter   | Type     | Description                   |
+| :---------: | :------: | ----------------------------- |
+| `email`     | `String` | The email address of the user |
+| `firstname` | `String` | The firstname of the user     |
+| `lastname`  | `String` | The lastname of the user      |
 
 ---
 
@@ -87,15 +88,15 @@ Get all products that exist
 | :---------: | :------: | ----------- |
 | -           | -        | -           |
 
-### GET /api/v1/product/:id_product
+### GET /api/v1/product/[:id_product](https://github.com/AGenson/moleculer-project-web-store/wiki#get-apiv1productid_product)
 
 Get a specific product from its id
 
-| Parameter    | Type     | Description             |
-| :----------: | :------: | ----------------------- |
+| Parameter    | Type     | Description           |
+| :----------: | :------: | --------------------- |
 | `product_id` | `String` | The id of the product |
 
-### GET /api/v1/product/:id_product/verify
+### GET /api/v1/product/[:id_product](https://github.com/AGenson/moleculer-project-web-store/wiki#get-apiv1productid_productverify)/verify
 
 Verify that a product exists from its id
 
@@ -103,7 +104,7 @@ Verify that a product exists from its id
 | :----------: | :------: | ----------------------- |
 | `product_id` | `String` | The id of the product |
 
-### PATCH /api/v1/product/:id_product
+### PATCH /api/v1/product/[:id_product](https://github.com/AGenson/moleculer-project-web-store/wiki#patch-apiv1productid_product)
 
 Update a product information from its id
 
@@ -114,7 +115,7 @@ Update a product information from its id
 | `description` | `String` | The description of the product |
 | `price`       | `Number` | The price of the product       |
 
-### PATCH /api/v1/product/:id_product/quantity_op/:quantity
+### PATCH /api/v1/product/[:id_product](https://github.com/AGenson/moleculer-project-web-store/wiki#patch-apiv1productid_productquantity_opquantity)/quantity_op/[:quantity](https://github.com/AGenson/moleculer-project-web-store/wiki#patch-apiv1productid_productquantity_opquantity)
 
 Add or remove quantity of a product from its id
 
@@ -123,7 +124,7 @@ Add or remove quantity of a product from its id
 | `product_id` | `String` | The id of the product                                                |
 | `quantity`   | `String` | The quantity you want to add (positive nbr) or remove (negative nbr) |
 
-### PATCH /api/v1/product/:id_product/increment
+### PATCH /api/v1/product/[:id_product](https://github.com/AGenson/moleculer-project-web-store/wiki#patch-apiv1productid_productincrement)/increment
 
 Increment a product's quantity from its id
 
@@ -131,7 +132,7 @@ Increment a product's quantity from its id
 | :----------: | :------: | -------------------------------------------------------------------- |
 | `product_id` | `String` | The id of the product                                                |
 
-### PATCH /api/v1/product/:id_product/decrement
+### PATCH /api/v1/product/[:id_product](https://github.com/AGenson/moleculer-project-web-store/wiki#patch-apiv1productid_productdecrement)/decrement
 
 Decrement a product's quantity from its id
 
