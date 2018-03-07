@@ -56,7 +56,7 @@ Verify if a user exists from his email address
 | :---------: | :------: | ----------------------------- |
 | `email`     | `String` | The email address of the user |
 
-### PATCH /api/v1/user/[:email](https://github.com/AGenson/moleculer-project-web-store/wiki#get-apiv1useremailverify)
+### PATCH /api/v1/user/[:email](https://github.com/AGenson/moleculer-project-web-store/wiki#patch-apiv1useremail)
 
 Update a user information from his email address
 
