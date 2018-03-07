@@ -34,13 +34,13 @@ Create a new user
 
 ### GET /api/v1/users
 
-Get all users that exists
+Get all users that exist
 
 | Parameter   | Type     | Description |
 | :---------: | :------: | ----------- |
 | -           | -        | -           |
 
-### GET /api/v1/user/:email
+### GET /api/v1/user/[:email]()
 
 Get a specific user from his email address
 
@@ -81,7 +81,7 @@ Create a new product
 
 ### GET /api/v1/products
 
-Get all products that exists
+Get all products that exist
 
 | Parameter   | Type     | Description |
 | :---------: | :------: | ----------- |
@@ -142,3 +142,77 @@ Decrement a product's quantity from its id
 ---
 
 ## Orders
+
+### POST /api/v1/order
+
+Create a new order
+
+| Parameter | Type     | Description                           |
+| :-------: | :------: | ------------------------------------- |
+| `id_user` | `String` | The id of a user linked to this order |
+
+### GET /api/v1/orders
+
+Get all orders that exist
+
+| Parameter   | Type     | Description |
+| :---------: | :------: | ----------- |
+| -           | -        | -           |
+
+### GET /api/v1/order/:id_order
+
+Get a specific order from its id
+
+| Parameter  | Type     | Description         |
+| :--------: | :------: | ------------------- |
+| `id_order` | `String` | The id of the order |
+
+### GET /api/v1/order/user/:id_user
+
+Get all orders linked to a specific user from his id
+
+| Parameter | Type     | Description        |
+| :-------: | :------: | ------------------ |
+| `id_user` | `String` | The id of the user |
+
+### GET /api/v1/order/:id_order/verify
+
+Verify that an order exists from its id
+
+| Parameter  | Type     | Description         |
+| :--------: | :------: | ------------------- |
+| `id_order` | `String` | The id of the order |
+
+### PATCH /api/v1/order/:id_order/product/:id_product
+
+Add a product to an order
+
+| Parameter    | Type     | Description           |
+| :----------: | :------: | --------------------- |
+| `id_order`   | `String` | The id of the order   |
+| `id_product` | `String` | The id of the product |
+
+### PATCH /api/v1/order/:id_order/product/:id_product/increment
+
+Increment a product's quantity in an order
+
+| Parameter    | Type     | Description           |
+| :----------: | :------: | --------------------- |
+| `id_order`   | `String` | The id of the order   |
+| `id_product` | `String` | The id of the product |
+
+### PATCH /api/v1/order/:id_order/product/:id_product/decrement
+
+Decrement a product's quantity in an order. Remove the product from the order if it's quantity equal 0
+
+| Parameter    | Type     | Description           |
+| :----------: | :------: | --------------------- |
+| `id_order`   | `String` | The id of the order   |
+
+### PATCH /api/v1/order/:id_order
+
+Validate an order. The order will be locked and cannot be changed after validation
+
+| Parameter    | Type     | Description         |
+| :----------: | :------: | ------------------- |
+| `id_order`   | `String` | The id of the order |
